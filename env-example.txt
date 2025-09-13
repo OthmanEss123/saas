@@ -1,0 +1,24 @@
+# Configuration Stripe
+STRIPE_SECRET_KEY=sk_test_your_secret_key_here
+STRIPE_WEBHOOK_SECRET=whsec_your_webhook_secret_here
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_your_publishable_key_here
+
+# Configuration Email SMTP
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+FROM_EMAIL=noreply@yourcompany.com
+FROM_NAME=Votre Entreprise
+
+# Configuration Application
+NEXT_PUBLIC_BASE_URL=http://localhost:3000
+COMPANY_NAME=Votre Entreprise
+
+# Base de données (optionnel - pour une future intégration)
+DATABASE_URL=postgresql://username:password@localhost:5432/invoice_db
+
+
+
+
+
